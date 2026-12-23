@@ -16,6 +16,8 @@ jobs:
           cd ROCKET_CHESS
 
       - uses: actions/setup-java@v4
+          with:
+    gradle-version: 8.9
         with:
           distribution: temurin
           java-version: 17
