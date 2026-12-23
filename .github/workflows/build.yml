@@ -27,9 +27,6 @@ jobs:
       - name: Build APK
         working-directory: ROCKET_CHESS
         run: gradle assembleDebug
-        working-directory: ROCKET_CHESS
-        run: gradle assembleDebug
-
       - uses: actions/upload-artifact@v4
         with:
           name: ROCKET-CHESS-APK
